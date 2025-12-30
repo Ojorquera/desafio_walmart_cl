@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="OpenCart Suite" parallel="false">
+    <test name="Functional Flows">
+        <classes>
+            <!-- Flujos usuario no registrado -->
+            <class name="tests.SearchFlowTest"/>
+            <class name="tests.RegistrationFlowTest"/>
+            <class name="tests.CheckoutFlowTest"/>
+
+            <!-- Flujos para usuario registrado -->
+            <class name="tests.LoginFlowTest"/>
+            <class name="tests.RegisteredCheckoutFlowTest"/>
+            <class name="tests.UpdateProfileTest"/>
+            <class name="tests.OrderHistoryTest"/>
+            <class name="tests.PasswordRecoveryTest"/>
+
+        </classes>
+    </test>
+</suite>
